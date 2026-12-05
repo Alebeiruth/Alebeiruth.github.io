@@ -14,5 +14,11 @@ Abra http://localhost:8000.
 
 ## Estrutura
 
-- `index.html`: página única com HTML, CSS e JS, sem dependências de build.
-- As traduções ficam no objeto `I18N`, no fim do `index.html`.
+- `index.html`: esqueleto da página (coluna fixa à direita, conteúdo rolável à esquerda).
+- `styles.css`: tema preto, layout e cards.
+- `app.js`: renderização, troca de idioma (PT / EN / ES) e menu que acompanha a rolagem.
+- `data/portfolio.js`: **todo o conteúdo** (perfil, experiência e projetos) nos três idiomas. Edite aqui para mudar textos.
+- `assets/`: imagens dos projetos, já recortadas e otimizadas.
+- `PORTFOLIO_SPEC.md`: especificação de design e conteúdo.
+
+Sem dependências e sem etapa de build: é HTML, CSS e JavaScript puro, publicado pelo GitHub Pages.
