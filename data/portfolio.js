@@ -172,11 +172,11 @@ window.PORTFOLIO = {
             es: "Backend de procesamiento de audio en tiempo real con Whisper para speech-to-text y LLM para extraer insights estratégicos estructurados durante eventos corporativos e industriales."
           },
           metric: {
-            pt: "+20% na captação de leads · Speech-to-Text em Tempo Real",
-            en: "+20% lead capture · Real-Time Speech-to-Text",
-            es: "+20 % en captación de leads · Speech-to-text en tiempo real"
+            pt: "Speech-to-Text em Tempo Real",
+            en: "Real-Time Speech-to-Text",
+            es: "Speech-to-text en tiempo real"
           },
-          stack: ["Python", "Whisper", "LangChain", "LangGraph", "Pinecone", "MCP", "Guardrails", "Azure"],
+          stack: ["Python", "Whisper", "LangChain", "PostgreSQL", "Guardrails", "Azure"],
           links: [{ kind: "site", url: "https://sabia.sistemafiep.org.br/login" }]
         },
         {
@@ -305,7 +305,7 @@ window.PORTFOLIO = {
             es: "Seleccionado para la galería de proyectos destacados 2025/2 · Nota superior a 9,0/10"
           },
           stack: ["PyTorch", "Deep Learning", "Computer Vision", "OpenCV", "Python"],
-          links: []
+          links: [{ kind: "github", url: "https://github.com/Alebeiruth/emotion_recognition_tcc" }]
         },
         {
           title: {
