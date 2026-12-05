@@ -12,7 +12,7 @@
       skip: "Pular para o conteúdo", navLabel: "Seções", langLabel: "Idioma",
       navAbout: "Sobre", navExp: "Experiência", emailLabel: "Enviar e-mail",
       more: "Ler mais", less: "Ler menos",
-      link: { site: "Site ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artigo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗" },
+      link: { site: "Site ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artigo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Feito à mão com HTML, CSS e JavaScript, sem framework. Publicado no GitHub Pages."
     },
     en: {
@@ -20,7 +20,7 @@
       skip: "Skip to content", navLabel: "Sections", langLabel: "Language",
       navAbout: "About", navExp: "Experience", emailLabel: "Send email",
       more: "Read more", less: "Read less",
-      link: { site: "Website ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Paper ↗", doi: "DOI ↗", kaggle: "Kaggle ↗" },
+      link: { site: "Website ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Paper ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hand-built with HTML, CSS and JavaScript, no framework. Hosted on GitHub Pages."
     },
     es: {
@@ -28,7 +28,7 @@
       skip: "Saltar al contenido", navLabel: "Secciones", langLabel: "Idioma",
       navAbout: "Sobre mí", navExp: "Experiencia", emailLabel: "Enviar correo",
       more: "Leer más", less: "Leer menos",
-      link: { site: "Web ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artículo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗" },
+      link: { site: "Web ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artículo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hecho a mano con HTML, CSS y JavaScript, sin framework. Publicado en GitHub Pages."
     }
   };

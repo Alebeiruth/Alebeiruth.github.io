@@ -61,9 +61,9 @@ window.PORTFOLIO = {
         es: "Desarrollador de Software (Back-end/IA)"
       },
       summary: {
-        pt: "Sistemas multiagente e assistentes RAG: Expo +Indústria (pico de 159 leads/dia e 76% de conversão em leads qualificados), SabIA Relacionamento (+20% na captação de leads) e Ostenta (base técnica da campanha Grand Prix no Colunistas Sul 2025).",
-        en: "Multi-agent systems and RAG assistants: Expo +Indústria (peak of 159 leads/day and 76% conversion to qualified leads), SabIA Relacionamento (+20% lead capture) and Ostenta (technical backbone of the Grand Prix-winning campaign at Colunistas Sul 2025).",
-        es: "Sistemas multiagente y asistentes RAG: Expo +Indústria (pico de 159 leads/día y 76 % de conversión a leads cualificados), SabIA Relacionamento (+20 % en captación de leads) y Ostenta (base técnica de la campaña ganadora del Grand Prix en Colunistas Sul 2025)."
+        pt: "Sistemas multiagente e assistentes RAG: Expo +Indústria (pico de 159 leads/dia e 76% de conversão em leads qualificados), Sab.IA (+20% na captação de leads) e Ostenta (base técnica da campanha Grand Prix no Colunistas Sul 2025).",
+        en: "Multi-agent systems and RAG assistants: Expo +Indústria (peak of 159 leads/day and 76% conversion to qualified leads), Sab.IA (+20% lead capture) and Ostenta (technical backbone of the Grand Prix-winning campaign at Colunistas Sul 2025).",
+        es: "Sistemas multiagente y asistentes RAG: Expo +Indústria (pico de 159 leads/día y 76 % de conversión a leads cualificados), Sab.IA (+20 % en captación de leads) y Ostenta (base técnica de la campaña ganadora del Grand Prix en Colunistas Sul 2025)."
       },
       stack: ["Python", "LangChain", "LangGraph", "LangSmith", "ChromaDB", "Pinecone", "MCP", "Azure"]
     },
@@ -115,9 +115,9 @@ window.PORTFOLIO = {
             es: "Pantalla de pendientes del portal GATE, con la cola de solicitudes por cliente y la agenda del equipo"
           },
           desc: {
-            pt: "Arquitetura e desenvolvimento full-stack de plataforma proprietária de IA para múltiplos clientes, orquestrando agentes autônomos e integrações externas via MCP (incluindo Gupy e Google Search Console).",
-            en: "Full-stack architecture and development of a multi-tenant proprietary AI platform, orchestrating autonomous agents and external tool integrations via MCP (including Gupy and Google Search Console).",
-            es: "Arquitectura y desarrollo full-stack de una plataforma de IA propietaria multicliente, que orquesta agentes autónomos e integraciones externas mediante MCP (incluidos Gupy y Google Search Console)."
+            pt: "Arquitetura e desenvolvimento full-stack de plataforma proprietária de IA para múltiplos clientes e para usuários internos, como as equipes de Atendimento e os Operadores, orquestrando agentes autônomos e integrações externas via MCP (incluindo Gupy e Google Search Console).",
+            en: "Full-stack architecture and development of a multi-tenant proprietary AI platform serving external clients and internal users such as Customer Service teams and Operators, orchestrating autonomous agents and external tool integrations via MCP (including Gupy and Google Search Console).",
+            es: "Arquitectura y desarrollo full-stack de una plataforma de IA propietaria multicliente, que también atiende a usuarios internos como los equipos de Atención y los Operadores, orquestando agentes autónomos e integraciones externas mediante MCP (incluidos Gupy y Google Search Console)."
           },
           metric: {
             pt: "Arquitetura Multi-Tenant & MCP em Produção",
@@ -172,11 +172,11 @@ window.PORTFOLIO = {
             es: "Backend de procesamiento de audio en tiempo real con Whisper para speech-to-text y LLM para extraer insights estratégicos estructurados durante eventos corporativos e industriales."
           },
           metric: {
-            pt: "Speech-to-Text & Síntese em Tempo Real",
-            en: "Real-Time Speech-to-Text & Synthesis",
-            es: "Speech-to-text y síntesis en tiempo real"
+            pt: "+20% na captação de leads · Speech-to-Text em Tempo Real",
+            en: "+20% lead capture · Real-Time Speech-to-Text",
+            es: "+20 % en captación de leads · Speech-to-text en tiempo real"
           },
-          stack: ["Python", "Whisper", "OpenAI API", "FastAPI", "RAG", "Docker"],
+          stack: ["Python", "Whisper", "LangChain", "LangGraph", "Pinecone", "MCP", "Guardrails", "Azure"],
           links: [{ kind: "site", url: "https://sabia.sistemafiep.org.br/login" }]
         },
         {
@@ -233,7 +233,7 @@ window.PORTFOLIO = {
             es: "Dataset propio · baseline del 64 % de precisión en detección"
           },
           stack: ["Python", "YOLOv8", "OpenCV", "Pandas"],
-          links: []
+          links: [{ kind: "site", url: "https://empreendedorismo.pucpr.br/projeto/sitrava/" }]
         },
         {
           title: {
@@ -369,7 +369,7 @@ window.PORTFOLIO = {
             es: "Sistemas embebidos y robótica de competición"
           },
           stack: ["C/C++", "ROS", "Arduino", "Modelagem 3D", "Sensors"],
-          links: []
+          links: [{ kind: "instagram", url: "https://www.instagram.com/equipepucpr/" }]
         },
         {
           title: {
