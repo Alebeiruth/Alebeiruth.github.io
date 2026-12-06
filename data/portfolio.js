@@ -431,7 +431,7 @@ window.PORTFOLIO = {
             es: "99,95 % menos parámetros entrenables (2,5B → 1,3M)"
           },
           stack: ["Python", "Gemma 2B", "LoRA", "KerasNLP", "Hugging Face"],
-          links: [{ kind: "kaggle", url: "https://www.kaggle.com/code/lfbf0808/lora-eedi-misconception" }]
+          links: [{ kind: "kaggle", url: "https://www.kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics" }]
         }
       ]
     },
