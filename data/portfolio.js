@@ -439,6 +439,7 @@ window.PORTFOLIO = {
     {
       id: "pessoal",
       title: { pt: "Pessoal & Produtos Autorais", en: "Personal & Own Products", es: "Personal y productos propios" },
+      navTitle: { pt: "Pessoal & Autorais", en: "Personal & Original", es: "Personal y propios" },
       intro: {
         pt: "Execução 0-to-1 como fundador e criador: Edge AI e aplicações que unem IA à minha bagagem em Arquitetura.",
         en: "0-to-1 execution as founder and creator: Edge AI and products that bring AI to my Architecture background.",

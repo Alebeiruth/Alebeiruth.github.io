@@ -10,7 +10,7 @@
     pt: {
       docTitle: "Alexandre Beiruth · Engenheiro de Software & IA",
       skip: "Pular para o conteúdo", navLabel: "Seções", langLabel: "Idioma",
-      navAbout: "Sobre", navExp: "Carreira", emailLabel: "Enviar e-mail",
+      navAbout: "Sobre", navExp: "Carreira", navProjects: "Projetos", emailLabel: "Enviar e-mail",
       more: "Ler mais", less: "Ler menos",
       link: { site: "Site ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artigo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Feito à mão com HTML, CSS e JavaScript. Publicado no GitHub Pages."
@@ -18,7 +18,7 @@
     en: {
       docTitle: "Alexandre Beiruth · Software & AI Engineer",
       skip: "Skip to content", navLabel: "Sections", langLabel: "Language",
-      navAbout: "About", navExp: "Career", emailLabel: "Send email",
+      navAbout: "About", navExp: "Career", navProjects: "Projects", emailLabel: "Send email",
       more: "Read more", less: "Read less",
       link: { site: "Website ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Paper ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hand-built with HTML, CSS and JavaScript. Hosted on GitHub Pages."
@@ -26,7 +26,7 @@
     es: {
       docTitle: "Alexandre Beiruth · Ingeniero de Software e IA",
       skip: "Saltar al contenido", navLabel: "Secciones", langLabel: "Idioma",
-      navAbout: "Sobre mí", navExp: "Trayectoria", emailLabel: "Enviar correo",
+      navAbout: "Sobre mí", navExp: "Trayectoria", navProjects: "Proyectos", emailLabel: "Enviar correo",
       more: "Leer más", less: "Leer menos",
       link: { site: "Web ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artículo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hecho a mano con HTML, CSS y JavaScript. Publicado en GitHub Pages."
@@ -246,9 +246,13 @@
     // Navegação
     const nav = $("#nav-list");
     nav.innerHTML = "";
-    [{ id: "sobre", label: ui.navAbout }, { id: "experiencia", label: ui.navExp }].concat(DATA.sections.map(s => ({ id: s.id, label: t(s.title, lang) })))
-      .forEach(s => {
-        const li = el("li");
+    [{ id: "sobre", label: ui.navAbout }, { id: "experiencia", label: ui.navExp }].concat(DATA.sections.map(s => ({ id: s.id, label: t(s.navTitle || s.title, lang), sub: true })))
+      .forEach((s, i) => {
+        // Rótulo informativo (não clicável) agrupando as seções de projetos.
+        if (s.sub && !nav.querySelector(".nav-sub")) {
+          nav.appendChild(el("li", "nav-group", ui.navProjects));
+        }
+        const li = el("li", s.sub ? "nav-sub" : "");
         const a = el("a", "", s.label);
         a.href = "#" + s.id;
         a.dataset.target = s.id;

@@ -84,6 +84,12 @@ strong { color: var(--text); font-weight: 500; }
   content: ""; width: 32px; height: 1px; background: #52525B;
   transition: width 0.2s ease, background-color 0.2s ease;
 }
+.nav-group {
+  margin-top: 16px; padding: 8px 0 4px;
+  font-family: var(--font-mono); font-size: 14px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--text); cursor: default; user-select: none;
+}
+.nav-sub { padding-left: 16px; }
 .nav a:hover, .nav a[aria-current="true"] { color: var(--text); }
 .nav a:hover::before, .nav a[aria-current="true"]::before { width: 64px; background: var(--accent); }
 .nav a[aria-current="true"] { color: var(--accent); }
