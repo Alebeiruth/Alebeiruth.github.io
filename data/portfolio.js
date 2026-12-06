@@ -43,6 +43,7 @@ window.PORTFOLIO = {
   experience: [
     {
       org: "GHFLY",
+      orgLinks: [{ url: "https://ghfly.com/" }],
       period: { pt: "Set 2026 — atual", en: "Sep 2026 — Present", es: "Sept. 2026 — actualidad" },
       role: { pt: "AI Full Stack Engineer", en: "AI Full Stack Engineer", es: "AI Full Stack Engineer" },
       summary: {
@@ -54,6 +55,7 @@ window.PORTFOLIO = {
     },
     {
       org: { pt: "Federação das Indústrias do Estado do Paraná (FIEP)", en: "Federation of Industries of the State of Paraná (FIEP)", es: "Federación de Industrias del Estado de Paraná (FIEP)" },
+      orgLinks: [{ url: "https://novo.sistemafiep.org.br/pt/" }],
       period: { pt: "Jan 2025 — Mai 2026", en: "Jan 2025 — May 2026", es: "Ene. 2025 — May. 2026" },
       role: {
         pt: "Desenvolvedor de Software (Back-end/IA)",
@@ -69,6 +71,7 @@ window.PORTFOLIO = {
     },
     {
       org: { pt: "Centro Integrado de Soluções de Inteligência Artificial (CISIA) – HOTMILK", en: "Integrated Center for Artificial Intelligence Solutions (CISIA) – HOTMILK", es: "Centro Integrado de Soluciones de Inteligencia Artificial (CISIA) – HOTMILK" },
+      orgLinks: [{ url: "https://hotmilk.pucpr.br/pdi/cisia/" }],
       period: { pt: "Mar 2024 — Jan 2025", en: "Mar 2024 — Jan 2025", es: "Mar. 2024 — Ene. 2025" },
       role: { pt: "Engenheiro de Machine Learning", en: "Machine Learning Engineer", es: "Ingeniero de Machine Learning" },
       summary: {
@@ -80,6 +83,11 @@ window.PORTFOLIO = {
     },
     {
       org: "COE Analytics & Sitrava",
+      // match = trecho do nome que vira link (sem match, o nome inteiro vira link).
+      orgLinks: [
+        { match: "COE Analytics", url: "https://www.linkedin.com/company/coeanalytics/" },
+        { match: "Sitrava", url: "https://empreendedorismo.pucpr.br/projeto/sitrava/" }
+      ],
       period: { pt: "Set 2023 — Mar 2024", en: "Sep 2023 — Mar 2024", es: "Sept. 2023 — Mar. 2024" },
       role: { pt: "Engenheiro de Machine Learning & IA", en: "Machine Learning & AI Engineer", es: "Ingeniero de Machine Learning e IA" },
       summary: {

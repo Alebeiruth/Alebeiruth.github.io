@@ -190,6 +190,26 @@
 
     $("#about").innerHTML = t(p.about, lang).map(par => `<p>${par}</p>`).join("");
 
+    // Nome da empresa, com os trechos de orgLinks virando links externos.
+    function renderOrg(job, lang) {
+      const p = el("p", "job-org");
+      let rest = typeof job.org === "string" ? job.org : t(job.org, lang);
+      (job.orgLinks || []).forEach(l => {
+        const text = l.match || rest;
+        const i = rest.indexOf(text);
+        if (i < 0) return;
+        if (i > 0) p.appendChild(document.createTextNode(rest.slice(0, i)));
+        const a = el("a", "", text);
+        a.href = l.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        p.appendChild(a);
+        rest = rest.slice(i + text.length);
+      });
+      if (rest) p.appendChild(document.createTextNode(rest));
+      return p;
+    }
+
     // Experiência
     const tl = $("#timeline");
     tl.innerHTML = "";
@@ -198,7 +218,7 @@
       li.appendChild(el("p", "job-date", t(job.period, lang)));
       const body = el("div", "job-body");
       body.appendChild(el("h3", "job-title", t(job.role, lang)));
-      body.appendChild(el("p", "job-org", typeof job.org === "string" ? job.org : t(job.org, lang)));
+      body.appendChild(renderOrg(job, lang));
       body.appendChild(el("p", "job-desc", t(job.summary, lang)));
       const tags = el("ul", "tags");
       tags.setAttribute("aria-label", "Stack");

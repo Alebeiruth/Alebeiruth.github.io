@@ -244,6 +244,9 @@ strong { color: var(--text); font-weight: 500; }
 .job-body { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
 .job-title { margin: 0; color: var(--text); font-size: 16.5px; font-weight: 600; line-height: 1.35; }
 .job-org { margin: -4px 0 0; color: var(--text-2); font-size: 14px; }
+.job-org a { color: inherit; transition: color 0.15s; }
+.job-org a::after { content: " \2197"; font-size: 0.85em; }
+.job-org a:hover { color: var(--accent); }
 .job-desc { margin: 0; font-size: 15px; }
 
 /* ---------- Footer ---------- */
