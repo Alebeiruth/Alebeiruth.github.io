@@ -361,16 +361,16 @@ window.PORTFOLIO = {
             es: "Prueba del detector identificando autos y un camión en una autopista, con cajas delimitadoras y niveles de confianza"
           },
           desc: {
-            pt: "Pesquisa em detecção de objetos embarcada em hardware de baixo custo (Raspberry Pi 4) com sensor RGB, usando um modelo YOLO leve. O objetivo era um <em>sensor inteligente</em> que informasse quais objetos estão à frente da câmera e sua posição em relação ao centro — a camada de percepção de um robô móvel autônomo em ROS 2.",
-            en: "Research on object detection embedded in low-cost hardware (Raspberry Pi 4) with an RGB sensor, using a lightweight YOLO model. The goal was a <em>smart sensor</em> reporting which objects are in front of the camera and their position relative to its center — the perception layer for an autonomous ROS 2 mobile robot.",
-            es: "Investigación en detección de objetos embebida en hardware de bajo costo (Raspberry Pi 4) con sensor RGB, usando un modelo YOLO ligero. El objetivo era un <em>sensor inteligente</em> que informara qué objetos están frente a la cámara y su posición respecto al centro — la capa de percepción de un robot móvil autónomo en ROS 2."
+            pt: "Pesquisa em detecção de objetos embarcada em hardware de baixo custo (Raspberry Pi 4) com sensor RGB, usando o modelo leve YOLOv4-tiny. O objetivo era um <em>sensor inteligente</em> que informasse quais objetos estão à frente da câmera e sua posição em relação ao centro — a camada de percepção de um robô móvel autônomo em ROS 2.",
+            en: "Research on object detection embedded in low-cost hardware (Raspberry Pi 4) with an RGB sensor, using the lightweight YOLOv4-tiny model. The goal was a <em>smart sensor</em> reporting which objects are in front of the camera and their position relative to its center — the perception layer for an autonomous ROS 2 mobile robot.",
+            es: "Investigación en detección de objetos embebida en hardware de bajo costo (Raspberry Pi 4) con sensor RGB, usando el modelo ligero YOLOv4-tiny. El objetivo era un <em>sensor inteligente</em> que informara qué objetos están frente a la cámara y su posición respecto al centro — la capa de percepción de un robot móvil autónomo en ROS 2."
           },
           metric: {
             pt: "Pesquisa científica com bolsa · Visão Computacional Embarcada",
             en: "Funded Undergraduate Research · Embedded Computer Vision",
             es: "Investigación científica con beca · Visión artificial embebida"
           },
-          stack: ["Python", "YOLO", "OpenCV", "Computer Vision", "Raspberry Pi", "ROS 2"]
+          stack: ["Python", "YOLOv4-tiny", "OpenCV", "Computer Vision", "Raspberry Pi", "ROS 2"]
         },
         {
           title: {
