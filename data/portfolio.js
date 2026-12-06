@@ -345,6 +345,35 @@ window.PORTFOLIO = {
         },
         {
           title: {
+            pt: "Detecção de Objetos em Hardware de Baixo Custo (Iniciação Científica)",
+            en: "Object Detection on Low-Cost Hardware (Undergraduate Research)",
+            es: "Detección de objetos en hardware de bajo costo (Iniciación Científica)"
+          },
+          org: {
+            pt: "Bolsista do Programa Institucional de Bolsas de Iniciação Científica (PIBIC) · Pontifícia Universidade Católica do Paraná · Orientador: Prof. Marco Antonio Simões Teixeira · 2023/2024",
+            en: "Scholarship holder, Institutional Undergraduate Research Scholarship Program (PIBIC) · Pontifical Catholic University of Paraná · Advisor: Prof. Marco Antonio Simões Teixeira · 2023/2024",
+            es: "Becario del Programa Institucional de Becas de Iniciación Científica (PIBIC) · Pontificia Universidad Católica de Paraná · Director: Prof. Marco Antonio Simões Teixeira · 2023/2024"
+          },
+          image: "assets/acad-pibic.jpg", video: "assets/acad-pibic.mp4", mode: "photo",
+          alt: {
+            pt: "Teste do detector identificando carros e um caminhão numa rodovia, com caixas delimitadoras e níveis de confiança",
+            en: "Detector test identifying cars and a truck on a highway, with bounding boxes and confidence scores",
+            es: "Prueba del detector identificando autos y un camión en una autopista, con cajas delimitadoras y niveles de confianza"
+          },
+          desc: {
+            pt: "Pesquisa em detecção de objetos embarcada em hardware de baixo custo (Raspberry Pi 4) com sensor RGB, usando um modelo YOLO leve. O objetivo era um <em>sensor inteligente</em> que informasse quais objetos estão à frente da câmera e sua posição em relação ao centro — a camada de percepção de um robô móvel autônomo em ROS 2.",
+            en: "Research on object detection embedded in low-cost hardware (Raspberry Pi 4) with an RGB sensor, using a lightweight YOLO model. The goal was a <em>smart sensor</em> reporting which objects are in front of the camera and their position relative to its center — the perception layer for an autonomous ROS 2 mobile robot.",
+            es: "Investigación en detección de objetos embebida en hardware de bajo costo (Raspberry Pi 4) con sensor RGB, usando un modelo YOLO ligero. El objetivo era un <em>sensor inteligente</em> que informara qué objetos están frente a la cámara y su posición respecto al centro — la capa de percepción de un robot móvil autónomo en ROS 2."
+          },
+          metric: {
+            pt: "Pesquisa científica com bolsa · Visão Computacional Embarcada",
+            en: "Funded Undergraduate Research · Embedded Computer Vision",
+            es: "Investigación científica con beca · Visión artificial embebida"
+          },
+          stack: ["Python", "YOLO", "OpenCV", "Computer Vision", "Raspberry Pi", "ROS 2"]
+        },
+        {
+          title: {
             pt: "Equipe de Robótica & Robô Sumô Autônomo",
             en: "Robotics Team & Autonomous Sumo Robot",
             es: "Equipo de Robótica y robot de sumo autónomo"

@@ -98,6 +98,21 @@
     });
     fig.appendChild(img);
 
+    // Vídeo curto em loop sobre a imagem (que vira poster/fallback).
+    // Só toca quando visível e se o usuário não pediu menos movimento.
+    if (item.video && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const v = el("video");
+      v.src = item.video;
+      v.poster = item.image;
+      v.muted = true; v.loop = true; v.playsInline = true;
+      v.preload = "none";
+      v.setAttribute("aria-hidden", "true");
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
+      }, { threshold: 0.25 }).observe(fig);
+      fig.appendChild(v);
+    }
+
     if (item.badge) {
       const b = el("img", "badge");
       b.src = item.badge;
