@@ -163,7 +163,7 @@ window.PORTFOLIO = {
             en: "Maintenance of a live generative AI product",
             es: "Mantenimiento de un producto de IA generativa en producción"
           },
-          stack: ["Python", "TypeScript", "MCP", "RAG", "Claude Code", "GCP", "Docker"],
+          stack: ["Python", "React", "Next.js", "PostgreSQL", "MCP", "Claude Code", "GCP", "Docker"],
           links: [{ kind: "site", url: "https://murma.com.br/" }]
         },
         {
