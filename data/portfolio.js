@@ -116,7 +116,7 @@ window.PORTFOLIO = {
             es: "Portal GATE — Plataforma multicliente de agentes de IA"
           },
           org: { pt: "GHFLY · 2026", en: "GHFLY · 2026", es: "GHFLY · 2026" },
-          image: "assets/pro-gate.jpg", mode: "screenshot",
+          image: "assets/pro-gate.jpg", zoom: true, mode: "screenshot",
           alt: {
             pt: "Tela de pendências do portal GATE, com fila de demandas por cliente e agenda da equipe",
             en: "GATE portal pending-items screen, with a per-client request queue and the team schedule",
@@ -168,7 +168,7 @@ window.PORTFOLIO = {
             es: "Sab.IA — Plataforma de transcripción e insights en tiempo real"
           },
           org: { pt: "Federação das Indústrias do Estado do Paraná (FIEP) / Instituto Euvaldo Lodi do Paraná (IEL-PR) · 2025", en: "Federation of Industries of the State of Paraná (FIEP) / Euvaldo Lodi Institute – Paraná (IEL-PR) · 2025", es: "Federación de Industrias del Estado de Paraná (FIEP) / Instituto Euvaldo Lodi de Paraná (IEL-PR) · 2025" },
-          image: "assets/pro-sabia.jpg", mode: "screenshot",
+          image: "assets/pro-sabia.jpg", zoom: true, mode: "screenshot",
           alt: {
             pt: "Tela de acesso da plataforma Sab.IA da Federação das Indústrias do Estado do Paraná (FIEP)",
             en: "Sign-in screen of the Sab.IA platform by the Federation of Industries of the State of Paraná (FIEP)",
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
             es: "Senai Ostenta — IA conversacional a gran escala"
           },
           org: { pt: "Serviço Nacional de Aprendizagem Industrial do Paraná (SENAI-PR) / Federação das Indústrias do Estado do Paraná (FIEP) · 2025–2026", en: "National Service for Industrial Training – Paraná (SENAI-PR) / Federation of Industries of the State of Paraná (FIEP) · 2025–2026", es: "Servicio Nacional de Aprendizaje Industrial de Paraná (SENAI-PR) / Federación de Industrias del Estado de Paraná (FIEP) · 2025–2026" },
-          image: "assets/pro-ostenta.jpg", mode: "screenshot",
+          image: "assets/pro-ostenta.jpg", zoom: true, mode: "screenshot",
           alt: {
             pt: "Página da campanha Senai Ostenta com o chat de IA aberto e as personas Cleitinho, Márcia e Sergião",
             en: "Senai Ostenta campaign page with the AI chat open and the Cleitinho, Márcia and Sergião personas",
@@ -224,7 +224,7 @@ window.PORTFOLIO = {
             en: "Sitrava · Consulting / AI Engineering · 2023–2024",
             es: "Sitrava · Consultoría / Ingeniería de IA · 2023–2024"
           },
-          image: "assets/pro-cv-startup.jpg", mode: "logo",
+          image: "assets/pro-cv-startup.jpg", zoom: true, mode: "logo",
           alt: {
             pt: "Logo da SITRAVA, startup de visão computacional",
             en: "Logo of SITRAVA, a computer vision startup",
@@ -254,7 +254,7 @@ window.PORTFOLIO = {
             en: "Corporate Projects & B2B Integrations",
             es: "Proyectos corporativos e integraciones B2B"
           },
-          image: "assets/pro-n8n.jpg", mode: "screenshot",
+          image: "assets/pro-n8n.jpg", zoom: true, mode: "screenshot",
           alt: {
             pt: "Fluxo de automação no n8n com webhooks, roteamento, PostgreSQL e agente de IA com RAG",
             en: "n8n automation workflow with webhooks, routing, PostgreSQL and a RAG AI agent",
@@ -296,7 +296,7 @@ window.PORTFOLIO = {
             en: "Pontifical Catholic University of Paraná · 2025/2",
             es: "Pontificia Universidad Católica de Paraná · 2025/2"
           },
-          image: "assets/acad-tcc.jpg", mode: "photo",
+          image: "assets/acad-tcc.jpg", zoom: true, mode: "photo",
           alt: {
             pt: "Alexandre ao lado do pôster do TCC projetado na galeria de destaque da Pontifícia Universidade Católica do Paraná",
             en: "Alexandre next to his thesis poster projected at the Pontifical Catholic University of Paraná project showcase",
@@ -354,7 +354,7 @@ window.PORTFOLIO = {
             en: "Scholarship holder, Institutional Undergraduate Research Scholarship Program (PIBIC) · Pontifical Catholic University of Paraná · Advisor: Prof. Marco Antonio Simões Teixeira · 2023/2024",
             es: "Becario del Programa Institucional de Becas de Iniciación Científica (PIBIC) · Pontificia Universidad Católica de Paraná · Director: Prof. Marco Antonio Simões Teixeira · 2023/2024"
           },
-          image: "assets/acad-pibic.jpg", video: "assets/acad-pibic.mp4", mode: "photo",
+          image: "assets/acad-pibic.jpg", video: "assets/acad-pibic.mp4", zoom: true, zoomVideo: "assets/acad-pibic-clip.mp4", mode: "photo",
           alt: {
             pt: "Teste do detector identificando carros e um caminhão numa rodovia, com caixas delimitadoras e níveis de confiança",
             en: "Detector test identifying cars and a truck on a highway, with bounding boxes and confidence scores",
@@ -457,7 +457,7 @@ window.PORTFOLIO = {
             en: "Creator & Software Architect · 2025–2026 · in development",
             es: "Creador y arquitecto de software · 2025–2026 · en desarrollo"
           },
-          image: "assets/pers-urbanrag.jpg", mode: "screenshot",
+          image: "assets/pers-urbanrag.jpg", zoom: true, mode: "screenshot",
           alt: {
             pt: "Quadro de parâmetros de uso e ocupação do solo da Lei de Zoneamento de Curitiba, uma das fontes indexadas",
             en: "Land use and occupancy parameter table from Curitiba's Zoning Law, one of the indexed sources",
@@ -487,7 +487,7 @@ window.PORTFOLIO = {
             en: "Co-founder & AI Engineer · 2026",
             es: "Cofundador e ingeniero de IA · 2026"
           },
-          image: "assets/pers-roots-ia.jpg", mode: "photo",
+          image: "assets/pers-roots-ia.jpg", zoom: true, mode: "photo",
           alt: {
             pt: "Protótipo do Roots.IA: Raspberry Pi 5 com HAT M.2 de aceleração de IA e antena LoRa",
             en: "Roots.IA prototype: Raspberry Pi 5 with an M.2 AI accelerator HAT and a LoRa antenna",

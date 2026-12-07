@@ -12,6 +12,7 @@
       skip: "Pular para o conteúdo", navLabel: "Seções", langLabel: "Idioma",
       navAbout: "Sobre", navExp: "Carreira", navProjects: "Projetos", emailLabel: "Enviar e-mail",
       more: "Ler mais", less: "Ler menos",
+      zoom: "Ampliar imagem", zoomVideo: "Ampliar vídeo", close: "Fechar",
       link: { site: "Site ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artigo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Feito à mão com HTML, CSS e JavaScript. Publicado no GitHub Pages."
     },
@@ -20,6 +21,7 @@
       skip: "Skip to content", navLabel: "Sections", langLabel: "Language",
       navAbout: "About", navExp: "Career", navProjects: "Projects", emailLabel: "Send email",
       more: "Read more", less: "Read less",
+      zoom: "Enlarge image", zoomVideo: "Enlarge video", close: "Close",
       link: { site: "Website ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Paper ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hand-built with HTML, CSS and JavaScript. Hosted on GitHub Pages."
     },
@@ -28,6 +30,7 @@
       skip: "Saltar al contenido", navLabel: "Secciones", langLabel: "Idioma",
       navAbout: "Sobre mí", navExp: "Trayectoria", navProjects: "Proyectos", emailLabel: "Enviar correo",
       more: "Leer más", less: "Leer menos",
+      zoom: "Ampliar imagen", zoomVideo: "Ampliar vídeo", close: "Cerrar",
       link: { site: "Web ↗", github: "GitHub ↗", pitch: "Pitch ↗", paper: "Artículo ↗", doi: "DOI ↗", kaggle: "Kaggle ↗", instagram: "Instagram ↗" },
       footer: "Hecho a mano con HTML, CSS y JavaScript. Publicado en GitHub Pages."
     }
@@ -120,7 +123,45 @@
       b.loading = "lazy";
       fig.appendChild(b);
     }
+
+    // Botão transparente sobre a miniatura que abre a imagem ampliada.
+    if (item.zoom) {
+      const z = el("button", "zoom");
+      z.type = "button";
+      z.setAttribute("aria-label", `${UI[lang][item.zoomVideo ? "zoomVideo" : "zoom"]}: ${img.alt}`);
+      z.addEventListener("click", () => openLightbox(item, img.alt, lang));
+      img.addEventListener("error", () => z.remove());
+      fig.appendChild(z);
+    }
     return fig;
+  }
+
+  // ---------- Lightbox ----------
+  const lightbox = el("dialog", "lightbox", '<button type="button" class="lightbox-close">×</button>');
+  // Qualquer clique fora da própria imagem fecha; Esc já é nativo do <dialog>.
+  lightbox.addEventListener("click", e => { if (!e.target.matches("img, video")) lightbox.close(); });
+  // Remove a mídia ao fechar, para o vídeo não continuar tocando escondido.
+  lightbox.addEventListener("close", () => lightbox.querySelector("img, video")?.remove());
+  document.body.appendChild(lightbox);
+
+  function openLightbox(item, alt, lang) {
+    lightbox.querySelector("img, video")?.remove();
+    let media;
+    if (item.zoomVideo) {
+      media = el("video");
+      media.muted = true; media.loop = true; media.autoplay = true; media.playsInline = true;
+      media.controls = true;
+      media.poster = item.image;
+      media.setAttribute("aria-label", alt);
+    } else {
+      media = el("img");
+      media.alt = alt;
+    }
+    media.src = item.zoomVideo || item.image;
+    lightbox.appendChild(media);
+    lightbox.setAttribute("aria-label", alt);
+    lightbox.querySelector("button").setAttribute("aria-label", UI[lang].close);
+    lightbox.showModal();
   }
 
   // ---------- Cards ----------

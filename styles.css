@@ -238,6 +238,33 @@ strong { color: var(--text); font-weight: 500; }
   font: 600 28px/1 var(--font-mono); color: var(--accent); letter-spacing: 0.06em;
 }
 
+/* ---------- Ampliar imagem ---------- */
+.zoom {
+  position: absolute; inset: 0; z-index: 2;
+  background: transparent; border: 0; padding: 0; border-radius: 8px; cursor: zoom-in;
+}
+.zoom:focus-visible { outline-offset: -3px; }
+.lightbox {
+  width: 100%; height: 100%; max-width: 100%; max-height: 100%;
+  margin: 0; border: 0; padding: 56px clamp(12px, 4vw, 48px);
+  background: rgba(0, 0, 0, 0.92); cursor: zoom-out;
+}
+.lightbox[open] { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; }
+.lightbox img, .lightbox video {
+  max-width: 100%; max-height: 100%; min-width: 0; min-height: 0;
+  border: 1px solid var(--border); border-radius: 8px; cursor: default;
+}
+/* O vídeo original é pequeno (464px): permite ampliar até 2x. */
+.lightbox video { width: min(100%, 928px); height: auto; }
+.lightbox-close {
+  position: fixed; top: 12px; right: 16px;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border);
+  font: 400 24px/1 var(--font-body); cursor: pointer;
+}
+.lightbox-close:hover { color: var(--accent); }
+html:has(.lightbox[open]) { overflow: hidden; }
+
 /* ---------- Experiência ---------- */
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .job {
