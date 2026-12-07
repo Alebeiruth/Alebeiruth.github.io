@@ -47,9 +47,9 @@ window.PORTFOLIO = {
       period: { pt: "Set 2026 — atual", en: "Sep 2026 — Present", es: "Sept. 2026 — actualidad" },
       role: { pt: "AI Full Stack Engineer", en: "AI Full Stack Engineer", es: "AI Full Stack Engineer" },
       summary: {
-        pt: "Ciclo completo (discovery, especificação, implementação e deploy) da plataforma proprietária de IA, com agentes especialistas encadeados e disparados por eventos, RAG avançado e tool calling. Liderança técnica do GATE V2 multi-cliente, com decisões de arquitetura sobre isolamento de dados, escalabilidade, permissões e latência.",
-        en: "End-to-end engineering (discovery, specification, implementation and deployment) of a proprietary AI platform with chained, event-triggered specialist agents, advanced RAG and tool calling. Technical lead for GATE V2, the multi-tenant version, owning architecture trade-offs on data isolation, scalability, permissions and latency.",
-        es: "Ciclo completo (discovery, especificación, implementación y despliegue) de la plataforma de IA propietaria, con agentes especialistas encadenados y activados por eventos, RAG avanzado y tool calling. Liderazgo técnico de GATE V2 multicliente, con decisiones de arquitectura sobre aislamiento de datos, escalabilidad, permisos y latencia."
+        pt: "Ciclo completo (discovery, especificação, implementação e deploy) da plataforma proprietária de IA, com agentes especialistas encadeados e disparados por eventos, RAG avançado e tool calling. Liderança técnica do GATE V2 multi-cliente, com decisões de arquitetura sobre isolamento de dados, escalabilidade, permissões e latência. Na Murma AI, plataforma de produção criativa de campanhas, atuo na correção de bugs e no estudo do desdobramento de marcas para diferentes mídias.",
+        en: "End-to-end engineering (discovery, specification, implementation and deployment) of a proprietary AI platform with chained, event-triggered specialist agents, advanced RAG and tool calling. Technical lead for GATE V2, the multi-tenant version, owning architecture trade-offs on data isolation, scalability, permissions and latency. On Murma AI, a campaign creative production platform, I work on bug fixing and on studying how brand creatives are adapted across media.",
+        es: "Ciclo completo (discovery, especificación, implementación y despliegue) de la plataforma de IA propietaria, con agentes especialistas encadenados y activados por eventos, RAG avanzado y tool calling. Liderazgo técnico de GATE V2 multicliente, con decisiones de arquitectura sobre aislamiento de datos, escalabilidad, permisos y latencia. En Murma AI, plataforma de producción creativa de campañas, trabajo en la corrección de errores y en el estudio de la adaptación de marcas a distintos medios."
       },
       stack: ["Python", "FastAPI", "React", "Next.js", "PostgreSQL", "LangGraph", "MCP", "Claude Code"]
     },
@@ -139,6 +139,32 @@ window.PORTFOLIO = {
           },
           stack: ["Python", "FastAPI", "React", "Next.js", "LangGraph", "MCP", "PostgreSQL"],
           links: []
+        },
+        {
+          title: {
+            pt: "Murma AI — Produção Criativa de Campanhas com IA",
+            en: "Murma AI — AI-Powered Campaign Creative Production",
+            es: "Murma AI — Producción creativa de campañas con IA"
+          },
+          org: { pt: "GHFLY · 2026", en: "GHFLY · 2026", es: "GHFLY · 2026" },
+          image: "assets/pro-murma.jpg", zoom: true, mode: "screenshot",
+          alt: {
+            pt: "Página inicial da Murma AI, plataforma de produção criativa de campanhas com IA",
+            en: "Home page of Murma AI, an AI-powered campaign creative production platform",
+            es: "Página de inicio de Murma AI, plataforma de producción creativa de campañas con IA"
+          },
+          desc: {
+            pt: "Plataforma que gera campanhas com IA (conceito, copy, KV, peças e vídeo) dentro das regras de cada marca. Atuei na correção de bugs e no estudo do sistema de desdobramento de marcas em diferentes mídias digitais e formatos de marketing.",
+            en: "Platform that generates AI campaigns (concept, copy, key visual, assets and video) within each brand's rules. I worked on bug fixing and on studying the system that adapts brand creatives across digital media and marketing formats.",
+            es: "Plataforma que genera campañas con IA (concepto, copy, key visual, piezas y video) dentro de las reglas de cada marca. Trabajé en la corrección de errores y en el estudio del sistema de adaptación de marcas a distintos medios digitales y formatos de marketing."
+          },
+          metric: {
+            pt: "Manutenção de produto de IA generativa no ar",
+            en: "Maintenance of a live generative AI product",
+            es: "Mantenimiento de un producto de IA generativa en producción"
+          },
+          stack: ["Python", "TypeScript", "MCP", "RAG", "Claude Code", "GCP", "Docker"],
+          links: [{ kind: "site", url: "https://murma.com.br/" }]
         },
         {
           title: {
