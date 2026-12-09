@@ -24,17 +24,20 @@ window.PORTFOLIO = {
       pt: [
         "Projeto e coloco em produção sistemas de IA generativa, pipelines RAG e arquiteturas multi-agentes conectadas via Model Context Protocol (MCP) — da validação técnica ao deploy escalável em nuvem ou na borda (Edge AI).",
         "Minha base combina <strong>Ciência da Computação</strong> (graduado com Honras Acadêmicas na Pontifícia Universidade Católica do Paraná), <strong>Especialização em Inteligência Artificial</strong> (Universidade Tecnológica Federal do Paraná) e vivência prévia de 8 anos em <strong>Arquitetura e Urbanismo</strong>. Essa formação híbrida orienta a forma como estruturo software: desenho sistemas resilientes, observáveis e pensados para resolver problemas reais de negócio e engenharia.",
-        "No dia a dia, trabalho principalmente com <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, bancos vetoriais, Docker e AWS</strong>, além de pesquisa aplicada em visão computacional e inferência embarcada."
+        "No dia a dia, trabalho principalmente com <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, bancos vetoriais, Docker e AWS</strong>, além de pesquisa aplicada em visão computacional e inferência embarcada.",
+        "Sou <strong>trilíngue</strong>: português do Brasil (nativo), espanhol (C1) e inglês (B2)."
       ],
       en: [
         "I design and ship production generative AI systems, RAG pipelines, and multi-agent architectures connected via Model Context Protocol (MCP) — from technical validation to scalable cloud and Edge AI deployments.",
         "My background combines <strong>Computer Science</strong> (graduated with Academic Honors from the Pontifical Catholic University of Paraná), a <strong>Graduate Specialization in Artificial Intelligence</strong> (Federal University of Technology – Paraná), and 8 years of prior experience in <strong>Architecture &amp; Urbanism</strong>. This hybrid foundation shapes how I engineer software: building resilient, observable systems tailored to real business and physical-world constraints.",
-        "My core stack centers on <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, vector databases, Docker, and AWS</strong>, alongside applied research in computer vision and embedded inference."
+        "My core stack centers on <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, vector databases, Docker, and AWS</strong>, alongside applied research in computer vision and embedded inference.",
+        "I am <strong>trilingual</strong>: Brazilian Portuguese (native), Spanish (C1), and English (B2)."
       ],
       es: [
         "Diseño y llevo a producción sistemas de IA generativa, pipelines RAG y arquitecturas multiagente conectadas mediante Model Context Protocol (MCP) — desde la validación técnica hasta el despliegue escalable en la nube o en el borde (Edge AI).",
         "Mi base combina <strong>Ciencias de la Computación</strong> (graduado con Honores Académicos en la Pontificia Universidad Católica de Paraná), una <strong>Especialización en Inteligencia Artificial</strong> (Universidad Tecnológica Federal de Paraná) y 8 años de experiencia previa en <strong>Arquitectura y Urbanismo</strong>. Esta formación híbrida guía cómo estructuro el software: diseño sistemas resilientes, observables y pensados para resolver problemas reales de negocio e ingeniería.",
-        "En el día a día trabajo sobre todo con <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, bases de datos vectoriales, Docker y AWS</strong>, además de investigación aplicada en visión artificial e inferencia embebida."
+        "En el día a día trabajo sobre todo con <strong>Python (FastAPI), Node.js/TypeScript, LangGraph, MCP, bases de datos vectoriales, Docker y AWS</strong>, además de investigación aplicada en visión artificial e inferencia embebida.",
+        "Soy <strong>trilingüe</strong>: portugués de Brasil (nativo), español (C1) e inglés (B2)."
       ]
     }
   },
