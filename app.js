@@ -232,6 +232,7 @@
 
     $("#name").textContent = p.name;
     $("#role").textContent = t(p.role, lang);
+    $("#languages").textContent = t(p.languages, lang);
     $("#tagline").textContent = t(p.tagline, lang);
     $("#link-github").href = p.links.github;
     $("#link-linkedin").href = p.links.linkedin;

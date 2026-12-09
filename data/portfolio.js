@@ -15,6 +15,11 @@ window.PORTFOLIO = {
       en: "Software & AI Engineer",
       es: "Ingeniero de Software e IA"
     },
+    languages: {
+      pt: "PT (nativo) · ES (C1) · EN (B2)",
+      en: "PT (native) · ES (C1) · EN (B2)",
+      es: "PT (nativo) · ES (C1) · EN (B2)"
+    },
     tagline: {
       pt: "AI Engineer, GenAI, Multiagentes, RAG, MCP, Edge AI e Python Backend — da arquitetura do MVP à produção.",
       en: "AI Engineer, GenAI, Multi-Agent Systems, RAG, MCP, Edge AI & Python Backend — from MVP architecture to production.",
