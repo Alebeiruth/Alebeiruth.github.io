@@ -90,7 +90,7 @@ window.PORTFOLIO = {
       stack: ["Python", "XGBoost", "LightGBM", "Pandas", "NumPy"]
     },
     {
-      org: "COE Analytics & Sitrava",
+      org: "COE Analytics & Sitrava & FinTech",
       // match = trecho do nome que vira link (sem match, o nome inteiro vira link).
       orgLinks: [
         { match: "COE Analytics", url: "https://www.linkedin.com/company/coeanalytics/" },
@@ -99,11 +99,11 @@ window.PORTFOLIO = {
       period: { pt: "Set 2023 — Mar 2024", en: "Sep 2023 — Mar 2024", es: "Sept. 2023 — Mar. 2024" },
       role: { pt: "Engenheiro de Machine Learning & IA", en: "Machine Learning & AI Engineer", es: "Ingeniero de Machine Learning e IA" },
       summary: {
-        pt: "Visão computacional na Sitrava (dataset próprio e modelo YOLOv8 com baseline de 64% de precisão na detecção) e agente de IA educacional na COE Analytics, com MVP em produção e banco de dados padronizado.",
-        en: "Computer vision at Sitrava (custom dataset and a YOLOv8 model with a 64% detection precision baseline) and an educational AI agent at COE Analytics, shipped to production as an MVP with a standardized database.",
-        es: "Visión artificial en Sitrava (dataset propio y modelo YOLOv8 con un baseline del 64 % de precisión en detección) y agente de IA educativo en COE Analytics, con el MVP en producción y la base de datos estandarizada."
+        pt: "Visão computacional na Sitrava (dataset próprio e modelo YOLOv8 com baseline de 64% de precisão na detecção) e agente de IA educacional na COE Analytics, com MVP em produção e banco de dados padronizado. Na FinTech (startup de contabilidade), agente em n8n que lê notas fiscais e recibos por OCR e gera JSON para o contador, com RAG no Pinecone, cálculos por fórmulas contábeis, dados pessoais anonimizados e dois modelos (OpenAI e DeepSeek) para equilibrar custo e latência.",
+        en: "Computer vision at Sitrava (custom dataset and a YOLOv8 model with a 64% detection precision baseline) and an educational AI agent at COE Analytics, shipped to production as an MVP with a standardized database. At the FinTech (an accounting startup), an n8n agent that reads invoices and receipts via OCR and outputs JSON for the accountant, with RAG on Pinecone, accounting-formula calculations, anonymized personal data and two models (OpenAI and DeepSeek) balancing cost and latency.",
+        es: "Visión artificial en Sitrava (dataset propio y modelo YOLOv8 con un baseline del 64 % de precisión en detección) y agente de IA educativo en COE Analytics, con el MVP en producción y la base de datos estandarizada. En la FinTech (startup de contabilidad), agente en n8n que lee facturas y recibos mediante OCR y genera JSON para el contador, con RAG en Pinecone, cálculos con fórmulas contables, datos personales anonimizados y dos modelos (OpenAI y DeepSeek) para equilibrar costo y latencia."
       },
-      stack: ["Python", "YOLOv8", "OpenCV", "GCP", "Firebase", "n8n"]
+      stack: ["Python", "YOLOv8", "OpenCV", "GCP", "Firebase", "n8n", "Pinecone", "OpenAI", "DeepSeek"]
     }
   ],
 
@@ -295,16 +295,16 @@ window.PORTFOLIO = {
             es: "Flujo de automatización en n8n con webhooks, enrutamiento, PostgreSQL y un agente de IA con RAG"
           },
           desc: {
-            pt: "Desenho de pipelines orientados a eventos conectando CRMs, APIs internas, webhooks e agentes de LLM para automatizar triagem operacional, enriquecimento de dados e rotinas de negócios.",
-            en: "Event-driven workflow pipelines connecting CRMs, internal APIs, webhooks, and LLM agents to automate operational triage, data enrichment, and business routines.",
-            es: "Diseño de pipelines orientados a eventos que conectan CRM, API internas, webhooks y agentes LLM para automatizar el triaje operativo, el enriquecimiento de datos y las rutinas de negocio."
+            pt: "Pipeline em n8n que extrai notas fiscais e recibos por OCR para JSON, com RAG no Pinecone sobre o histórico do cliente. Cálculos por fórmulas contábeis fora do LLM e pseudonimização de dados pessoais antes de chamar os modelos (OpenAI e DeepSeek).",
+            en: "n8n pipeline that extracts invoices and receipts via OCR into JSON, with RAG on Pinecone over the client's history. Calculations run on accounting formulas outside the LLM, and personal data is pseudonymized before calling the models (OpenAI and DeepSeek).",
+            es: "Pipeline en n8n que extrae facturas y recibos mediante OCR a JSON, con RAG en Pinecone sobre el historial del cliente. Los cálculos usan fórmulas contables fuera del LLM y los datos personales se seudonimizan antes de llamar a los modelos (OpenAI y DeepSeek)."
           },
           metric: {
             pt: "Automação End-to-End com LLMs & APIs",
             en: "End-to-End Automation with LLMs & APIs",
             es: "Automatización end-to-end con LLM y API"
           },
-          stack: ["n8n", "Webhooks", "Node.js", "LLM APIs", "PostgreSQL"],
+          stack: ["n8n", "OCR", "Pinecone", "RAG", "OpenAI", "DeepSeek"],
           links: []
         }
       ]
